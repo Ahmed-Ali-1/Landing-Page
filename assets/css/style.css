@@ -21,7 +21,7 @@
 }
 
 section {
-    padding: 4rem 6% 2rem;
+    padding: 4rem 6% 4rem;
 }
 
 /* ----------HEADER-SECTION---------- */
@@ -31,9 +31,10 @@ header {
     top: 0;
     left: 0;
     width: 100%;
-    padding: 1rem 2%;
+    padding: 0.9rem 2%;
     background: var(--white-color);
     display: flex;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
     justify-content: space-between;
     align-items: center;
     z-index: 100;
@@ -237,6 +238,7 @@ span {
     background: var(--white-color);
     border-radius: 50%;
     padding: 20px;
+    width: 100px;
 
 }
 
@@ -315,12 +317,12 @@ span {
 /* ----------CONTACT-SECTION---------- */
 
 .contact-section {
-    background: var(--bg-color);
+    background-color: #d6eaf5;
     padding: 60px 0 80px;
 }
 
 .form_container {
-    width: 60%;
+    width: 50%;
     margin: auto;
     text-align: center;
 }
@@ -455,7 +457,7 @@ textarea {
 }
 
 .footer-icon a {
-    padding: 8px 12px;
+    padding: 6px 10px;
     background-color: var(--white-color);
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
     border-radius: 50%;
