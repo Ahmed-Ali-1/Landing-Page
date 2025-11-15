@@ -393,8 +393,10 @@ textarea {
 }
 
 .contact-btn:hover {
-    background: #007bb5;
+    background: hsl(199, 100%, 35%);
 }
+
+/* ----------FOOTER-SECTION---------- */
 
 .footer-container {
     background: var(--white-color);
