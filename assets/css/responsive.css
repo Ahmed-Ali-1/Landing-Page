@@ -1,0 +1,15 @@
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+    }
+
+    .row {
+        flex-direction: column;
+    }
+
+    .contact-btn {
+        float: none;
+        width: 100%;
+        margin-top: 10px;
+    }
+}
