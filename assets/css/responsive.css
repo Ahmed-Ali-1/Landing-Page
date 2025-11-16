@@ -1,15 +1,290 @@
+/* ----------NAVBAR SECTION---------- */
 @media (max-width: 768px) {
-    .container {
+    .navbar ul {
+        display: none;
+    }
+
+    header {
+        padding: 0.8rem 4%;
+    }
+}
+
+/* ----------HERO SECTION---------- */
+@media (max-width: 1224px) {
+    .hero-text {
+        width: 50%;
+    }
+
+}
+
+@media (max-width: 992px) {
+    .hero-text h1 {
+        font-size: 26px;
+        font-weight: 600;
+        color: var(--black-color);
+        margin-bottom: 20px;
+    }
+
+    .hero-img {
+        width: 50%;
+    }
+
+    .succlent {
+        top: 34%;
+        left: 22%;
+    }
+
+    .rock {
+        top: 18%;
+        right: 1%;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 7rem 6% 1rem;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-text p {
+        line-height: 1.6;
+        margin-bottom: 36px;
+    }
+
+    .hero-img {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .hero-img .bill {
+        width: 260px;
+    }
+
+    .succlent {
+        top: 32%;
+        left: 34%;
+        width: 40px;
+    }
+
+    .rock {
+        width: 50px;
+        top: 22%;
+        right: 26%;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-text h1 {
+        font-size: 1.4rem;
+    }
+
+    .hero-text p {
+        font-size: 11px;
+        line-height: 1.5;
+        margin-bottom: 30px;
+    }
+
+    .hero-img .bill {
+        width: 200px;
+    }
+
+    .succlent {
+        width: 30px;
+        top: 32%;
+        left: 30%;
+    }
+
+    .rock {
+        width: 40px;
+        top: 20%;
+        right: 16%;
+    }
+
+    .btn-cta,
+    .btn-cta_white {
+        padding: 6px 26px;
+        font-size: 10px;
+
+    }
+}
+
+/* ----------ABOUT SECTION---------- */
+@media (max-width: 992px) {
+    .about-section {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .about-images {
+        width: 100%;
+    }
+
+    .about-content {
+        width: 70%;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-images {
+        width: 100%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .about-images img {
+        height: 160px;
+    }
+
+    .about-content h2 {
+        font-size: 24px;
+        line-height: 1.4;
+    }
+}
+
+@media (max-width: 450px) {
+    .about-images {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .about-images img {
+        height: 200px;
+    }
+
+    .about-content {
+        width: 100%;
+    }
+
+    .about-content h2 {
+        font-size: 22px;
+    }
+}
+
+/* ----------SERVICES SECTION---------- */
+@media (max-width: 992px) {
+    .services_content p {
+        max-width: 70%;
+    }
+}
+
+@media (max-width: 768px) {
+    .services_content p {
+        max-width: 100%;
+
+    }
+}
+
+@media (max-width: 450px) {
+    .services_content h2 {
+        font-size: 24px;
+    }
+}
+
+/* ----------CONTACT-SECTION---------- */
+@media (max-width: 992px) {
+    .form_container {
         width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    .form_container {
+        width: 100%;
     }
 
     .row {
         flex-direction: column;
+        gap: 20px;
+    }
+
+    input,
+    textarea {
+        font-size: 13px;
+        padding: 12px;
     }
 
     .contact-btn {
-        float: none;
         width: 100%;
+        text-align: center;
+        float: none;
+        padding: 12px;
+        font-size: 14px;
         margin-top: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .form_container {
+        width: 100%;
+    }
+
+    input,
+    textarea {
+        font-size: 12px;
+    }
+
+    .contact-btn {
+        font-size: 13px;
+        padding: 10px;
+    }
+}
+
+/* ---------- RESPONSIVE FOOTER ---------- */
+@media (max-width: 900px) {
+    .footer-container {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .footer-logo,
+    .footer-about,
+    .footer-contact,
+    .footer-icon {
+        max-width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 35px;
+
+    }
+
+    .footer-logo,
+    .footer-about,
+    .footer-contact,
+    .footer-icon {
+        max-width: 100%;
+    }
+
+    .footer-about ul {
+        padding: 0;
+    }
+
+    .footer-about ul li {
+        padding: 5px 0;
+    }
+
+    .footer-icon {
+        justify-content: center;
+        align-items: center;
+    }
+
+    .footer-icon a {
+        padding: 8px 12px;
+    }
+
+    .copyright p {
+        font-size: 12px;
     }
 }
